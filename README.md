@@ -1,4 +1,4 @@
-# IELTS-APP 🎓
+# IELTSpire 🎓
 
 An interactive IELTS preparation and practice application built with **Flutter**.  
 The application provides students with dedicated practice environments for IELTS **Listening, Reading, Writing, and Speaking**, along with user profiles, analytics, results, and an administration dashboard.
